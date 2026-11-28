@@ -72,4 +72,24 @@ Performed analysis on:
 - Monthly order counts.
 
 ### 6. Data Visualization
-Used Matplotlib and Seaborn to create visual
+Used Matplotlib and Seaborn to create visualizations and identify important sales patterns.
+
+### 7. Business Insights
+Generated insights related to revenue performance, popular products, customer spending, and geographical sales distribution.
+
+## Files Included
+- `Ecommerce_Retail_Analytics.ipynb` – Complete Python analysis, code, outputs, and visualizations.
+- `README.md` – Project description, objectives, and workflow.
+
+**Note:** The original and cleaned datasets are not included in this repository due to file-size limitations. The original dataset can be downloaded from the UCI Machine Learning Repository using the link provided above.
+
+## Conclusion
+This project demonstrates the practical application of Python and data analytics techniques in the e-commerce retail domain. Through data cleaning, exploratory data analysis, statistical analysis, and visualization, meaningful business insights were extracted from real-world transaction data.
+
+The project helped develop practical skills in data preprocessing, business analytics, data visualization, and insight generation.
+
+## Author
+Created as part of an internship task on Real-world Data Analytics.
+
+## Dataset Attribution
+The dataset is provided by the UCI Machine Learning Repository and is licensed under CC BY 4.0.
